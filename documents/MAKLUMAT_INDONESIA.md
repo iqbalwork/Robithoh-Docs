@@ -33,4 +33,4 @@ Demikian MAKLUMAT PPKN III disampaikan untuk menjadi pedoman.
 3. Adc
 4. Arsip
 
-[Tautan Sumber](https://www.facebook.com/share/1LRmSBz87e/)
+Sumber: https://www.facebook.com/share/1LRmSBz87e/

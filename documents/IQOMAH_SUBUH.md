@@ -1,11 +1,11 @@
 # BACAAN SHOLAWAT SEBELUM IQOMAH SHOLAT SHUBUH
 ## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
-> 📖 **Rangkaian Waktu Hendak Shubuh**:
-> 1. [Tarhim Shubuh](TARHIM_TQN.md)
-> 2. [Dustur](DUSTUR.md)
-> 3. **Sholawat Sebelum Iqomah Shubuh** *(Naskah ini)*
-> 4. [Sholawat Bani Hasyim](SHOLAWAT_BANI_HASYIM.md)
+**Rangkaian Waktu Hendak Shubuh:**
+1. Tarhim Shubuh
+2. Dustur
+3. **Sholawat Sebelum Iqomah Shubuh** *(Naskah ini)*
+4. Sholawat Bani Hasyim
 
 ---
 

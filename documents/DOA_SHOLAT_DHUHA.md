@@ -1,7 +1,7 @@
 # DO'A SHOLAT DHUHA
 ## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
-> 📖 **Pengantar & Tatacara**: [Baca Pengantar Kumpulan Do'a - Do'a TQN](PENGANTAR_DOA_DOA_TQN.md)
+**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 *Doa Memohon Keberkahan & Kecukupan Rezeki Sholat Dhuha*
 

@@ -1,7 +1,7 @@
 # WIRID KEMALAIKATAN
 ## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
-> 📖 **Pengantar & Tatacara**: [Baca Pengantar Kumpulan Do'a - Do'a TQN](PENGANTAR_DOA_DOA_TQN.md)
+**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 *Maklumat Guru Agung Hadrotus Syeikh ABAH AOS Ra Qs ~ Senin, 5 Juni 2023*
 

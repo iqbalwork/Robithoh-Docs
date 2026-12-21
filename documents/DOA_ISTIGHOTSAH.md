@@ -3,7 +3,7 @@
 
 *(Dibaca minimal 1 kali dalam sehari)*
 
-> 📖 **Pengantar & Tatacara**: [Baca Pengantar Kumpulan Do'a - Do'a TQN](PENGANTAR_DOA_DOA_TQN.md)
+**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 ---
 

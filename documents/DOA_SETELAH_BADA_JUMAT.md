@@ -1,7 +1,7 @@
 # DO'A SETELAH SHOLAT JUM'AT (BA'DA JUM'AT)
 ## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
-> 📖 **Pengantar & Tatacara**: [Baca Pengantar Kumpulan Do'a - Do'a TQN](PENGANTAR_DOA_DOA_TQN.md)
+**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 *Himbauan Pangersa Abah ~ Selasa, 13 September 2022 M / 16 Romadhon 6 1444 H*
 

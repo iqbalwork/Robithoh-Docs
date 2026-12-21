@@ -1,7 +1,7 @@
 # 'AMALAN IKHWAN YANG PERLU REZEKI (QS. ASY-SYURA: 19)
 ## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
-> 📖 **Pengantar & Tatacara**: [Baca Pengantar Kumpulan Do'a - Do'a TQN](PENGANTAR_DOA_DOA_TQN.md)
+**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 *Doa & Amalan Pembuka Pintu Rezeki ~ Pangersa ABAH AOS Qs*
 
