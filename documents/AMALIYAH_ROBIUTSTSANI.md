@@ -74,7 +74,7 @@ Demikian wasiat ayah, semoga اَللّهُ melimpahkan taufiq dan hidayahnya ke
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-53 : Syaikh Abdul Qodir Wafat
 
@@ -98,7 +98,7 @@ Syaikh wafat pada malam Senin ba’da ‘Isya, tanggal 11 Robi’ul Akhir tahun 
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

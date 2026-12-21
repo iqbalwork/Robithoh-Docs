@@ -64,7 +64,7 @@ Saat itu juga, datanglah Ghoutsul A’zhom Syaikh Abdul Qodir Al Jailani berteku
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

@@ -40,7 +40,7 @@ Niat Sholat  :
 
 Ushollii sunnata syukril wudluu’i rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Taala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Taala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -57,7 +57,7 @@ Niat Sholat :
 
 Ushollii sunnata tahiyyatil masjidi rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -73,7 +73,7 @@ Niat Sholat :
 
 Ushollii sunnatat taubati rok’ataini lillahi ta’aala
 
-Artinya: Saya niat sholat sunnah Taubat dua roka’at karena اَللّهُ ta’ala.*
+*Artinya: Saya niat sholat sunnah Taubat dua roka’at karena اَللّهُ ta’ala.*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : An-Nisaa’ ayat 64
 
@@ -100,7 +100,7 @@ Niat Sholat  :
 
 Ushollii sunnatal haajati rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Hajat dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Hajat dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Al-Ikhlash (11x)
 
@@ -192,7 +192,7 @@ Niat Sholat :
 
 Ushollii sunnatat tahajjudi rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahajjud dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahajjud dua roka’at karena اَللّهُ Ta’ala.*
 
 Bacaan Sholat                                     :
 
@@ -236,7 +236,7 @@ Niat Sholat :
 
 Ushollii sunnatat tasbiihi rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Tasbih dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya : Saya niat sholat sunnah Tasbih dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca surat : Al-Ikhlash :
  - Roka’at 1 = surat Al-Ikhlas sebanyak 4x
@@ -268,7 +268,7 @@ Bacaan Lafadz Tasbih             :
 
 Subhaanallohi wal hamdu lillaahi wa  laa ilaaha illalloohi walloohu Akbar
 
-Artinya : Maha Suci اَللّهُ, Segala Puji bagi اَللّهُ, Tidak ada tuhan kecuali اَللّهُ, اَللّهُ Maha Besar.*
+*Artinya : Maha Suci اَللّهُ, Segala Puji bagi اَللّهُ, Tidak ada tuhan kecuali اَللّهُ, اَللّهُ Maha Besar.*
 
 ---
 
@@ -407,7 +407,7 @@ Niat Sholat  :
 
 Ushollii sunnatan lisyukril wudluu’i rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -424,7 +424,7 @@ Niat Sholat :
 
 Ushollii sunnatat tahiyyatil masjid rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -442,7 +442,7 @@ Niat Sholat                           :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ibrahim (Ayat 34)
 
@@ -462,7 +462,7 @@ Setelah Salam langsung sujud sambil berdo’a : :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
 ---
 
@@ -475,7 +475,7 @@ Niat Sholat :
 اُصَلِّي سُنَّةَ الصُّبْحِ رَكْعَتَيْنِ لِلّٰهِ تَعَالٰى
 
 Ushollii sunnatas subhi rok’ataini lillaahi ta’alaa
-Artinya : Saya niat sholat sunnah Subuh dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya : Saya niat sholat sunnah Subuh dua roka’at karena اَللّهُ Ta’ala.*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Al-Qodar
 
@@ -503,7 +503,7 @@ Niat Sholat :
 
 Ushollii sunnata lidaf’il balaa’i rok’ataini lillaahi ta’alaa
 
-Artinya : Saya niat sholat sunnah Lidaf’il Bala’ dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Lidaf’il Bala’ dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Al-Insyiroh
 
@@ -527,7 +527,7 @@ Niat Sholat :
 
 Ushollii fardhus shubhi rok’ataini adaa’an lillaahi ta’aala
 
-Artinya : Saya niat sholat fardhu subuh dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat fardhu subuh dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ad-Dhuha
 
@@ -851,7 +851,7 @@ Al faatihah
 Artinya:
 Wahai orang yang sampai kepada muridnya ketika permohonan bantuan disampaikan, meski ia berada jauh ditimur kudamu telah siap dengan pelananya, pedangmu telah terhunus, tombakmu siap dilemparkan, busurmu telah ditarik, anak panahmu siap membidik sasaran, dan tungganganmu amat tinggi. Tolonglah kami dalam memenuhi segala hajat yang baik urusan dunia dan akhirat.
 
-“ Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin”
+**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
 **Artinya:**
 Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
 
@@ -882,7 +882,7 @@ Niat Sholat :
 
 Ushollii sunnatan lisyukril wudluu’i rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Taala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Taala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -900,7 +900,7 @@ Niat Sholat :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : Ibrahim (Ayat 34)
 
@@ -920,7 +920,7 @@ Setelah Salam langsung sujud sambil berdo’a :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya: “Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya: “Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
 ---
 
@@ -935,7 +935,7 @@ Niat Sholat :
 اُصَلِّي سُنَّةَ الضُّحَى اَرْبَعَ رَكَعَاتٍ لِلّٰهِ تَعَالٰى
 
 Ushollii sunnatad dhuha arba’a rok’ataini lillaahi ta’aala
-Artinya : Saya niat sholat sunnah Dhuha empat roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Dhuha empat roka’at karena اَللّهُ Ta’ala*
 
 Setelah Al-Fatihah membaca surat berikut :
 
@@ -972,7 +972,7 @@ Niat Sholat :
 اُصَلِّي سُنَّةَ الضُّحَى اَرْبَعَ رَكَعَاتٍ لِلّٰهِ تَعَالٰى
 
 Ushollii sunnatad dhuha arba’a rok’ataini lillaahi ta’aala
-Artinya : Saya niat sholat sunnah Dhuha empat roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Dhuha empat roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at kelima setelah Al-Fatihah membaca surat : Ad-Dhuha
 
@@ -1012,7 +1012,7 @@ Niat Sholat :
 
 Ushollii sunnatan likifaarotil bauli rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Kifarotil Baul dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Kifarotil Baul dua roka’at karena اَللّهُ Ta’ala*
 
  - Pada setiap roka’at setelah Al-Fatihah membaca : Al -Kautsar (7x)
 
@@ -1064,7 +1064,7 @@ Niat Sholat  :
 
 Ushollii sunnatan lisyukril wudluu’i rok’ataini lillaahi ta’alaa
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ ta’ala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1081,7 +1081,7 @@ Niat Sholat :
 
 Ushollii sunnatat tahiyyatil masjid rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1099,7 +1099,7 @@ Niat Sholat                           :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ibrahim (Ayat 34)
 
@@ -1119,7 +1119,7 @@ Setelah Salam langsung sujud sambil berdo’a : :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
 ---
 
@@ -1131,7 +1131,7 @@ Niat Sholat :
 
 Ushollii sunnatad dzuhri rok’ataini qobliyatan lillaahi ta’aala
 
-Artinya:Saya niat sholat sunnah qobliyah dhuhur dua roka’at karena اَللّهُ ta’ala*
+*Artinya:Saya niat sholat sunnah qobliyah dhuhur dua roka’at karena اَللّهُ ta’ala*
 
 ---
 
@@ -1143,7 +1143,7 @@ Niat Sholat :
 
 Ushollii fardho dzuhri arba’a raka’aatin adaa’an lillaahi ta’aala
 
-Artinya :Saya niat sholat fardhu dhuhur empat roka’at karena اَللّهُ ta’ala*
+*Artinya :Saya niat sholat fardhu dhuhur empat roka’at karena اَللّهُ ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : Al-Kafirun
 
@@ -1170,7 +1170,7 @@ Niat Sholat :
 
 Usholli sunnatad dzuhri rok’ataini ba’diyatan lillahi ta’aala
 
-Artinya :Saya niat sholat sunnah ba’da Dzuhur dua roka’at karena اَللّهُ Ta’ala*
+*Artinya :Saya niat sholat sunnah ba’da Dzuhur dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1200,7 +1200,7 @@ Niat Sholat  :
 
 Ushollii sunnatan lisyukril wudluu’i rok’ataini lillaahi Ta’alaa
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ ta’ala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1217,7 +1217,7 @@ Niat Sholat :
 
 Ushollii sunnatat tahiyyatil masjid rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1235,7 +1235,7 @@ Niat Sholat :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ibrahim (Ayat 34)
 
@@ -1255,9 +1255,9 @@ Setelah Salam langsung sujud sambil berdo’a : :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
-“ Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin”
+**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
 **Artinya:**
 Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
 
@@ -1271,7 +1271,7 @@ Niat Sholat :
 
 Ushollii sunnatal ashri rok’ataini lillaahi ta’aala
 
-Artinya :Saya niat sholat sunnah Ashar dua roka’at karena اَللّهُ Ta’ala*
+*Artinya :Saya niat sholat sunnah Ashar dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1285,7 +1285,7 @@ Niat Sholat :
 
 Usholli fardhol ashri arba’aroka’atin lillahi ta’aala
 
-Artinya :Saya niat sholat fardhu Ashar empat roka’at karena اَللّهُ Ta’ala*
+*Artinya :Saya niat sholat fardhu Ashar empat roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : Al-Ashr
 
@@ -1334,7 +1334,7 @@ Niat Sholat  :
 
 Ushollii sunnatan lisyukril wudluu’i rok’ataini lillaahi Ta’alaa
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ ta’ala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1351,7 +1351,7 @@ Niat Sholat :
 
 Ushollii sunnatat tahiyyatil masjid rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1369,7 +1369,7 @@ Niat Sholat :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ibrahim (Ayat 34)
 
@@ -1389,9 +1389,9 @@ Setelah Salam langsung sujud sambil berdo’a : :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
-“ Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin”
+**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
 **Artinya:**
 Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
 
@@ -1405,7 +1405,7 @@ Niat Sholat :
 
 Ushollii Sunnata Qobla magribi Rok’ataini Lillahi Ta’ala
 
-Artinya : Saya niat sholat sunnah qobla magrib Lillahi Ta’ala dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah qobla magrib Lillahi Ta’ala dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1419,7 +1419,7 @@ Niat Sholat :
 
 Usholli fardlo magribi tsalasa rokaatin Lillahi Ta’ala
 
-Artinya : Saya niat sholat fardu magrib tiga rokaat karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat fardu magrib tiga rokaat karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Al-Kafirun
 
@@ -1446,7 +1446,7 @@ Niat Sholat :
 
 Usholli Sunnatal maghribi rok’ataini ba’diyatan lillahi ta’aala
 
-Artinya : Saya niat sholat sunnah ba’da magrib dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah ba’da magrib dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1462,7 +1462,7 @@ Niat Sholat :
 
 Ushollii sunnatal awwaabiin rok’ataini lillaahi ta’alaa
 
-Artinya : Saya niat sholat sunnah Awwaabiin dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Awwaabiin dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1502,7 +1502,7 @@ Niat Sholat :
 
 Ushollii sunnata birril waalidaini rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Birrul Waalidain dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Birrul Waalidain dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Ayat Kursi, Surat Al-Falaq, Surat An-Naas (Masing-masing dibaca 5x)
 
@@ -1563,7 +1563,7 @@ Niat Shalat  :
 
 Ushollii sunnatan lihifzhil iimaan rok’ataini lillaahi ta’alaa
 
-Artinya : Saya niat sholat sunnah Li Hifdhil Imaan dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Li Hifdhil Imaan dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : Al-Kafirun
 
@@ -1593,7 +1593,7 @@ Niat Sholat                           :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ibrahim (Ayat 34)
 
@@ -1613,9 +1613,9 @@ Setelah Salam langsung sujud sambil berdo’a : :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
-“ Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin”
+**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
 **Artinya:**
 Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
 
@@ -1631,7 +1631,7 @@ Setelah selesai dilanjutkan Sholawat Bani Hasyim sampai menjelang adzan Isya
 2. Sholat Fardhu Isya 4 Roka’at
 3. Sholat Sunnah Ba’diyah Isya 2 Roka’at (Duduk)
 4. Dzikir Harian
-5. Sholat Sunnah Lidaf’il Bala 2 Roka’at / Sholat Sunnah Syukri Lailatul Qodar 4 Roka’at 2x Salam (Dilaksanakan pada setiap malam sepuluh akhir bulan hijriah)
+5. Sholat Sunnah Lidaf’il Bala 2 Roka’at / Sholat Sunnah Syukri Lailatul Qodar 4 Roka’at 2x Salam (Dimulai pada tanggal 20 Hijriah sampai akhir bulan Hijriah)
 6. Khotaman
 
 ---
@@ -1646,7 +1646,7 @@ Niat Sholat :
 
 Ushollii sunnatal isya’i rok’ataini qobliyatan lillaahi ta’aala
 
-Artinya :Saya niat sholat sunnah qobliyah isya dua roka’at karena اَللّهُ Ta’ala*
+*Artinya :Saya niat sholat sunnah qobliyah isya dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek.
 
@@ -1660,7 +1660,7 @@ Niat Sholat :
 
 Usholli fardhol isya’i arba’aroka’atin adaa’an lillahi ta’aala
 
-Artinya :Saya niat sholat fardhu isya empat roka’at karena اَللّهُ Ta’ala*
+*Artinya :Saya niat sholat fardhu isya empat roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : Al-Fiil
 
@@ -1685,7 +1685,7 @@ Niat Sholat :
 
 Usholli sunnatal isya’i rok’ataini ba’diyatan lillahi ta’aala
 
-Artinya :Saya niat sholat sunnah ba’da isya dua roka’at karena اَللّهُ Ta’ala*
+*Artinya :Saya niat sholat sunnah ba’da isya dua roka’at karena اَللّهُ Ta’ala*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1742,17 +1742,19 @@ Setelah selesai dilanjutkan Khotaman
 
 **Catatan :**
 
-Setiap malam 21 Hijriah s/d Akhir bulan hijriah, Sholat Sunnah Syukri Lailatul Qodar 4 roka’at 2x salam. Dilaksanakan setelah sholat Isya tanpa sholat Lidaf’il bala dan khotaman. (Khotaman dipindahkan setelah DZIKIR ba’da ashar.)
+Sholat Lailatul Qodar dimulai pada tanggal **20 Hijriah sampai tanggal 30 (akhir bulan Hijriah)**, 4 roka’at 2x salam. Dilaksanakan setelah dzikir sholat Isya (apabila sudah menginjak bulan Romadhon tanggal 20 Hijriah, dilaksanakan sesudah sholat Tarowih) tanpa sholat Lidaf’il bala dan khotaman. (Khotaman dipindahkan setelah DZIKIR ba’da Ashar.)
 
  - Jumlah : 4 Roka’at 2x Salam
 
 Niat Sholat :
 
-Ushollii sunnatan syukri lailatul qodar rok’ataini lillaahi ta’aala
+أُصَلِّيْ سُنَّةً شُكْرِ لَيْلَةِ الْقَدْرِ رَكْعَتَيْنِ لِلّٰهِ تَعَالٰى
 
-Artinya :Saya niat sholat sunnah syukur lailatul qodar dua roka’at karena اَللّهُ Ta’ala*
+**Usholii sunnatan syukri lailatul qodri rok’ataini lillaahi Ta’aalaa**
 
- - Setelah Al-Fatihah membaca :At-Takatsur (1x) & Al-Ikhlash (3x)
+*Artinya : Saya niat sholat sunnah syukur lailatul qodar dua roka’at karena اَللّهُ Ta’aalaa.*
+
+ - Setelah Al-Fatihah membaca : At-Takatsur (1x) & Al-Ikhlash (3x)
 
 At-Takatsur
 
@@ -1760,32 +1762,29 @@ At-Takatsur
 
 أَلْهَاكُمُ التَّكَاثُرُ . حَتَّى زُرْتُمُ الْمَقَابِرَ . كَلَّا سَوْفَ تَعْلَمُونَ . ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ . كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ . لَتَرَوُنَّ الْجَحِيمَ . ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ . ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ
 
-Alhaakumut takaatsur. Hattaa zurtumul maqoobir. Kallaa saufa ta’lamuun. Tsumma kallaa saufa ta’lamuun. Kallaa lau ta’lamuuna ‘ilmal yaqiin. Latarowunnal jahiim. Tsumma latarowunnahaa ‘ainal yaqiin. Tsumma latus-alunna yauma-idzin ‘anin na’iim
+**Alhaakumut takaatsur. Hattaa zurtumul maqoobir. Kallaa saufa ta’lamuun. Tsumma kallaa saufa ta’lamuun. Kallaa lau ta’lamuuna ‘ilmal yaqiin. Latarowunnal jahiim. Tsumma latarowunnahaa ‘ainal yaqiin. Tsumma latus-alunna yauma-idzin ‘anin na’iim**
 
 Al-Ikhlash
 
 قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤
 
-Qul Huwalloohu Ahad, Alloohus-Shomad, Lam Yalid Wa Lam Yuulad, Wa Lam Yakul-Lahuu Kufuwan Ahad.
+**Qul Huwalloohu Ahad, Alloohus-Shomad, Lam Yalid Wa Lam Yuulad, Wa Lam Yakul-Lahuu Kufuwan Ahad.**
 
 Dilanjutkan dengan Do’a (Dibaca sebanyak 26 kali) :
 
-> **Amanah Pangersa Abah (Sabtu, 3 Oktober 2026)**:
-> - **Bacaan Ke-1 s/d Ke-25 (dibaca 25x):**
-> 
-> اَللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا
-> 
-> *Allohumma innaka 'afuwwun kariim tuhibbul 'afwa fa'fu 'annaa*
-> 
-> - **Bacaan Ke-26 (Memakai tambahan "يَا كَرِيمُ" di akhir):**
-> 
-> اَللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا يَا كَرِيمُ
-> 
-> *Allohumma innaka 'afuwwun kariim tuhibbul 'afwa fa'fu 'annaa yaa kariim*
-> 
-> *(Sumber: Ustadz Lukman - Aspri Pangersa Abah Aos | Penyusun Redaksi: Acep Deden Praja Tasman)*
+- **Bacaan Ke-1 s/d Ke-25 (dibaca 25x):**
 
-*Artinya : Yaa اَللّهُ , sesungguhnya Engkau Dzat Maha Pengampun lagi Maha Mulia dan suka Mengampuni, ampunilah kami wahai Dzat Yang Maha Mulia.*
+اللّٰهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا
+
+**Allohumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'annaa (25x)**
+
+- **Bacaan Ke-26 (Memakai tambahan "يَا كَرِيمُ" di akhir):**
+
+اللّٰهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنَّا يَا كَرِيمُ
+
+**Allohumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'annaa yaa kariim**
+
+*Artinya : Yaa اَللّهُ, sesungguhnya Engkau Dzat Maha Pengampun dan suka Mengampuni, ampunilah kami wahai Dzat Yang Maha Mulia.*
 
 ## SEBELUM TIDUR
 
@@ -1811,7 +1810,7 @@ Niat Sholat  :
 
 Ushollii sunnatan lisyukril wudluu’i rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Syukrul Wudhu dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1828,7 +1827,7 @@ Niat Sholat :
 
 Ushollii sunnatat tahiyyatil masjid rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Tahiyyatul Masjid dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Surat Pendek
 
@@ -1846,7 +1845,7 @@ Niat Sholat                           :
 
 Ushollii sunnata syukrin ni’imati rok’ataini lillaahi ta’aala
 
-Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Syukrun Ni’mat dua roka’at karena اَللّهُ Ta’ala*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat :Ibrahim (Ayat 34)
 
@@ -1866,7 +1865,7 @@ Setelah Salam langsung sujud sambil berdo’a : :
 
 Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
 
-Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
 
 ---
 
@@ -1880,7 +1879,7 @@ Niat Sholat :
 
 Ushollii sunnatat taubati rok’ataini lillahi ta’aala
 
-Artinya: Saya niat sholat sunnah Taubat dua roka’at karena اَللّهُ ta’ala.*
+*Artinya: Saya niat sholat sunnah Taubat dua roka’at karena اَللّهُ ta’ala.*
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : An-Nisaa’ ayat 64
 
@@ -1908,7 +1907,7 @@ Niat :
 
 Ushollii sunnatal istikhoroti rok’ataini  lillaahi ta’alaa
 
-Artinya : Saya niat sholat sunnah Istikharoh dua roka’at karena اَللّهُ Ta’ala*
+*Artinya : Saya niat sholat sunnah Istikharoh dua roka’at karena اَللّهُ Ta’ala*
 
  - Setiap roka’at setelah Al-Fatihah membaca surat : Ayat kursi (1x) & Al-Ikhlas (7x).
 
@@ -1940,7 +1939,7 @@ Niat Sholat  :
 
 Ushollii sunnatal haajati rok’ataini lillaahi ta’aala
 
-Artinya: Saya niat sholat sunnah Hajat dua roka’at karena اَللّهُ Ta’ala.*
+*Artinya: Saya niat sholat sunnah Hajat dua roka’at karena اَللّهُ Ta’ala.*
 
  - Setelah Al-Fatihah membaca : Al-Ikhlash (11x)
 

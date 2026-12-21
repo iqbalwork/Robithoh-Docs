@@ -68,7 +68,7 @@ Beliau diliputi cahaya sehingga tidak seorangpun yang mampu melihatnya. Sedang u
 اللّٰهُمَّ انْثُـرْ عَلَيْهِ النَّفَحَاتِ وَالرِّضْوَانِ، وَأَمِدَّنَا بِأَسْرَارِهِ فِى كُلِّ وَقْتٍ وَمَكَانِ
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-32: Syaikh Abdul Qodir Berbuka Puasa Di Rumah Murid-Muridnya Pada Satu Waktu Yang Bersamaan
 
@@ -82,7 +82,7 @@ Peristiwa ini di kota Baghdad sudah masyhur di kalangan masyarakat dan sudah men
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

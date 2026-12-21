@@ -82,7 +82,7 @@ Selesai beliau meluapkan isi hati nuraninya, tangan Rosululloh Shollallohu 'Alai
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

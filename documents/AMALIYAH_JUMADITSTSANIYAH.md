@@ -66,7 +66,7 @@ Mengenai peristiwa ini Syaikh munajat kepada اَللّهُ, “Ya اَللّه�
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-16 : Syaikh Abdul Qodir Menghidupkan Orang Yang Sudah Mati.
 
@@ -80,7 +80,7 @@ Setelah mereka menemukan sebuah kuburan tua, sudah berusia lima ratus tahun, lal
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-17 : Syekh Abdul Qodir Merebut Ruh Dari Malakul Maut
 
@@ -92,7 +92,7 @@ Menghadapi kejadian ini malaikat unjuk pihatur kepada اَللّهُ : “Ya ا�
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

@@ -1,8 +1,16 @@
 {
-  "version": 20,
-  "updatedAt": "2026-10-07T03:04:52Z",
-  "totalDocuments": 92,
+  "version": 21,
+  "updatedAt": "2026-12-21T02:39:07Z",
+  "totalDocuments": 96,
   "documents": [
+    {
+      "fileName": "AMALAN_MELEK.md",
+      "sha256": "915e4773ba99d2cd4e18c64b55a383ddea11faf49113e94322873072d3305462",
+      "size": 1627,
+      "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALAN_MELEK.md",
+      "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALAN_MELEK.md",
+      "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALAN_MELEK.md"
+    },
     {
       "fileName": "AMALIAH_IBU_HAMIL.md",
       "sha256": "1a67b30d3431856a72e1795a87702199617cb91ff0b6b882136be8c073320566",
@@ -13,96 +21,96 @@
     },
     {
       "fileName": "AMALIYAH_DZULHIJJAH.md",
-      "sha256": "d000b58f9022ac30a34965a1549d57f5aa997666207963960ccda0a9cb25793d",
-      "size": 11256,
+      "sha256": "d4cde6f8cddf91dafbe1640f0d8e6b71b548966984dcc04cc3396daa7b79f94a",
+      "size": 11235,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_DZULHIJJAH.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_DZULHIJJAH.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_DZULHIJJAH.md"
     },
     {
       "fileName": "AMALIYAH_DZULQODAH.md",
-      "sha256": "9d81b9d5f4ed1fae0f1ee84643b577d0adafa3fe2fdf6cce64833be7ee3ea5ba",
-      "size": 10326,
+      "sha256": "78164a125c29b273f2bee1dba9ebf27c38cbf920af2129286bbd7329a2075c6c",
+      "size": 10305,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_DZULQODAH.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_DZULQODAH.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_DZULQODAH.md"
     },
     {
       "fileName": "AMALIYAH_JUMADILULA.md",
-      "sha256": "0d78b070c232ac155e5b8566774b720e20e965f07c743f35c26f123fbaa3d853",
-      "size": 11601,
+      "sha256": "fa009c2d39fd099df9306e4081cf590b9ae17f802e53452fb0db8811283ce45b",
+      "size": 11559,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_JUMADILULA.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_JUMADILULA.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_JUMADILULA.md"
     },
     {
       "fileName": "AMALIYAH_JUMADITSTSANIYAH.md",
-      "sha256": "d5600b5f162beb717183a08f9efd61566530277f3dcf02710a88f0ede2d32af3",
-      "size": 14374,
+      "sha256": "623727945e2f09bdc1e59d2732043238894018b2b43119b588975e92bf741a15",
+      "size": 14311,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_JUMADITSTSANIYAH.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_JUMADITSTSANIYAH.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_JUMADITSTSANIYAH.md"
     },
     {
       "fileName": "AMALIYAH_MUHARROM.md",
-      "sha256": "627e5da93fda08ad8e6b5c428e31e61267124565e9bdd9ccec061d0e42085379",
-      "size": 11102,
+      "sha256": "18cb7b64e00a34734c0d5c5554a24cc6b23da1bf8b349f3610b5d180cb53ef21",
+      "size": 11060,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_MUHARROM.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_MUHARROM.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_MUHARROM.md"
     },
     {
       "fileName": "AMALIYAH_ROBIULAWAL.md",
-      "sha256": "1060150fd0dee6cc9417f651d110d8606fb19829a10ee6790a09fa89c254a25a",
-      "size": 10086,
+      "sha256": "d9813e384602b60f58ac96e61254f333fa4858404aced327062f38249ed9b65c",
+      "size": 10044,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROBIULAWAL.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROBIULAWAL.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_ROBIULAWAL.md"
     },
     {
       "fileName": "AMALIYAH_ROBIUTSTSANI.md",
-      "sha256": "ecf2b4c381b45903e5137cec05be442a4320457d636f6b598de9fd8334073713",
-      "size": 13731,
+      "sha256": "a3cce209ec37d606e81d065c60b1ef1110c5f2fcfd5526a9e5dc36ea62abe31c",
+      "size": 13689,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROBIUTSTSANI.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROBIUTSTSANI.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_ROBIUTSTSANI.md"
     },
     {
       "fileName": "AMALIYAH_ROJAB.md",
-      "sha256": "d45f8f1c2674d4cf4f55a602ab7f675f701b2cf4cd5f0b9a93dcb23d49974139",
-      "size": 9871,
+      "sha256": "791bd2dcd212daf951d1a12f634ec40df1e5fa8c6b4fcdff19f378e0e5de8ff0",
+      "size": 9850,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROJAB.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROJAB.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_ROJAB.md"
     },
     {
       "fileName": "AMALIYAH_ROMADHON.md",
-      "sha256": "e1e3191ec002506e48ff7a355e240420a8e5e0b1b96dfcf9b9604ee5342bf928",
-      "size": 10714,
+      "sha256": "2d3dafc2d02693bb84933d958ac6a0bffd8a3bf7e15399f563cded170696d8e7",
+      "size": 10672,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROMADHON.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_ROMADHON.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_ROMADHON.md"
     },
     {
       "fileName": "AMALIYAH_SHOFAR.md",
-      "sha256": "f4f52e74987ef1f617ac97e9f40b346b3d1e6aea5a8ad1e485231a441b919dab",
-      "size": 11196,
+      "sha256": "ac2fa0e7095acf50363c5b9a514f159518911c115e37afa7838047c4bbbca5c5",
+      "size": 11175,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_SHOFAR.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_SHOFAR.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_SHOFAR.md"
     },
     {
       "fileName": "AMALIYAH_SYABAN.md",
-      "sha256": "9f53e8db0848524311b2baadab12e8d934a7fdcf2283a27931a5a672bcbd92c6",
-      "size": 9362,
+      "sha256": "b4712ec49069a4fe44ca675caa9cc34ddca617ed074ba34833c182ea9748974d",
+      "size": 9341,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_SYABAN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_SYABAN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_SYABAN.md"
     },
     {
       "fileName": "AMALIYAH_SYAWAL.md",
-      "sha256": "8a3d3cfae64776270b7c9f362d1d330e563a5a69f6a989fcd49be3988b038043",
-      "size": 10579,
+      "sha256": "98e960e75a27a702a80093913a7543638488c2e91c126040b384cbcb8aaa6b73",
+      "size": 10537,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_SYAWAL.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/AMALIYAH_SYAWAL.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/AMALIYAH_SYAWAL.md"
@@ -236,6 +244,14 @@
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DOA_MEMINTA_JODOH.md"
     },
     {
+      "fileName": "DOA_MENJAWAB_ADZAN.md",
+      "sha256": "f1b54808f21d91dc945c2fc755b5868867aacc29e27468476ce4480fcb646146",
+      "size": 4889,
+      "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_MENJAWAB_ADZAN.md",
+      "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_MENJAWAB_ADZAN.md",
+      "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DOA_MENJAWAB_ADZAN.md"
+    },
+    {
       "fileName": "DOA_MINUM_AIR_ZAMZAM.md",
       "sha256": "b47a3149af0bfc1ff53e76c2504288275174068a375d619a897c29eaff2a1b84",
       "size": 895,
@@ -266,6 +282,14 @@
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_SEBELUM_MAKAN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_SEBELUM_MAKAN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DOA_SEBELUM_MAKAN.md"
+    },
+    {
+      "fileName": "DOA_SEBELUM_REHAT.md",
+      "sha256": "f223562c4b78022746bce828fbcbcf7dc449abbda6037ad2e4a93260708679b8",
+      "size": 626,
+      "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_SEBELUM_REHAT.md",
+      "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_SEBELUM_REHAT.md",
+      "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DOA_SEBELUM_REHAT.md"
     },
     {
       "fileName": "DOA_SELEPAS_SALAM.md",
@@ -341,24 +365,24 @@
     },
     {
       "fileName": "DZIARAH_KUBUR.md",
-      "sha256": "6e6fee8ad5d378ebb9a56a6ee790600610ac871e3c521260f58bfe67b815812b",
-      "size": 35994,
+      "sha256": "fc70b365392f2939a7ffe945afeed30002e1ffff80955e47f18af52e48b01e45",
+      "size": 35967,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DZIARAH_KUBUR.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DZIARAH_KUBUR.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DZIARAH_KUBUR.md"
     },
     {
       "fileName": "DZIARAH_UMUM.md",
-      "sha256": "dd6d9edf4bd10045515eafcd5d5f4b99d5afa536042cc0648078de67d14bba12",
-      "size": 35764,
+      "sha256": "43a05aa4e9302535f969c6b5e08989d2468db85f9105bc67df2f5e8faab54f03",
+      "size": 35737,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DZIARAH_UMUM.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DZIARAH_UMUM.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DZIARAH_UMUM.md"
     },
     {
       "fileName": "DZIARAH_WALIYULLOH.md",
-      "sha256": "369efd140c650283dda263ba44ae294635cf7a80c57f79fe3a9a23102f3aeb42",
-      "size": 35483,
+      "sha256": "7e00271c9ebe32a624c481d12794450b62f85ba5f48ed97de87abfa19f51bbdb",
+      "size": 35456,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DZIARAH_WALIYULLOH.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DZIARAH_WALIYULLOH.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DZIARAH_WALIYULLOH.md"
@@ -381,8 +405,8 @@
     },
     {
       "fileName": "KHOTAMAN_TQN.md",
-      "sha256": "639dcde4dbe3f44a8f906f506642b9298ce374e5ad2f1420b376b7a0d395095c",
-      "size": 38337,
+      "sha256": "dc079619978be5f18566c86c453a06e7a3041b4f1c4b39676d8b7e666d18f347",
+      "size": 38310,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/KHOTAMAN_TQN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/KHOTAMAN_TQN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/KHOTAMAN_TQN.md"
@@ -493,8 +517,8 @@
     },
     {
       "fileName": "PENGANTAR_SHOLAT_BULANAN_TQN.md",
-      "sha256": "a49f656b60849d1d514058ae582d2e8e45c274838543a141a99237910ab7a13a",
-      "size": 804,
+      "sha256": "8003897aeceb835abb3789f432343d7f823b5cda5291541bf6d82db257b44f21",
+      "size": 921,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/PENGANTAR_SHOLAT_BULANAN_TQN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/PENGANTAR_SHOLAT_BULANAN_TQN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/PENGANTAR_SHOLAT_BULANAN_TQN.md"
@@ -548,6 +572,14 @@
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/PENGANTAR_WAKTU_HENDAK_SHUBUH_TQN.md"
     },
     {
+      "fileName": "SALAM_HADIR_KEPADA_ROSULULLOH.md",
+      "sha256": "96eba0145dffc67b8ac25999b16ec4ca300e86ff6d8188e4f921c86ca15cbac6",
+      "size": 5132,
+      "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SALAM_HADIR_KEPADA_ROSULULLOH.md",
+      "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SALAM_HADIR_KEPADA_ROSULULLOH.md",
+      "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/SALAM_HADIR_KEPADA_ROSULULLOH.md"
+    },
+    {
       "fileName": "SALAM_KEPADA_WALI_MURSYID.md",
       "sha256": "c53a6d4e12ae8e0999e807c723c6bb0dcf2243a489285e2d43a9a179f3a89251",
       "size": 1989,
@@ -573,24 +605,24 @@
     },
     {
       "fileName": "SHOLAT_BULANAN.md",
-      "sha256": "1ed68d15f98fcdd4493a13dd2c2aefe41709d386ea7bedcc92133c6609f25ff8",
-      "size": 2607,
+      "sha256": "fa899b6660617226cd525eb08f79cbd73f1a819b7d44446af534cefe5023cc31",
+      "size": 2339,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SHOLAT_BULANAN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SHOLAT_BULANAN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/SHOLAT_BULANAN.md"
     },
     {
       "fileName": "SHOLAT_HARIAN.md",
-      "sha256": "90d251614b092d70d019825174509bbbe4a4d882ef94cee345cd8f02e9d35a2b",
-      "size": 115165,
+      "sha256": "f9c13065f94c030ba7d2a59eb0a180c23a3fce7cb47f12e411feba7ea8e41285",
+      "size": 115379,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SHOLAT_HARIAN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SHOLAT_HARIAN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/SHOLAT_HARIAN.md"
     },
     {
       "fileName": "SHOLAT_LAILATUL_QODAR.md",
-      "sha256": "85514238aacd10b73047e9783c0c83c703b924c2518c0d2883de1ab74a9cdf99",
-      "size": 3634,
+      "sha256": "2d867196367ef90bfa7a7099e10dd63a917daddfb57ce2e7690e69ca38b041ca",
+      "size": 3687,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SHOLAT_LAILATUL_QODAR.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/SHOLAT_LAILATUL_QODAR.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/SHOLAT_LAILATUL_QODAR.md"
@@ -685,8 +717,8 @@
     },
     {
       "fileName": "TAHLIL_TQN.md",
-      "sha256": "2a773a4e06178e97dd655e250cf297a3ad81830c527a4ad6fe706a45bb563b18",
-      "size": 34216,
+      "sha256": "24ae61506abdc508d5bbbea85214d0f0cc5e6c474211924cd21fb000f3f08b30",
+      "size": 34189,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/TAHLIL_TQN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/TAHLIL_TQN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/TAHLIL_TQN.md"
@@ -725,8 +757,8 @@
     },
     {
       "fileName": "TAWASSUL_TQN.md",
-      "sha256": "2b1b2c80fb78c49b25bd6d318c62e1591b46f4fd843373c6aa7f5febc26a3400",
-      "size": 19668,
+      "sha256": "f99a15ca3c8a8a13a8a4a660330d8bc536e39d9d72f75970c700d03855dbdcab",
+      "size": 19641,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/TAWASSUL_TQN.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/TAWASSUL_TQN.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/TAWASSUL_TQN.md"

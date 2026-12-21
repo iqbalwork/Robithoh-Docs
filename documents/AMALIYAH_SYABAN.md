@@ -66,7 +66,7 @@ Demikianlah beliau beribadah semalam suntuk, setelah dua pertiga malam beliau me
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

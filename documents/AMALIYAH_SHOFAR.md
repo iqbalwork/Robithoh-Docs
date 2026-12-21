@@ -74,7 +74,7 @@ Setiap hari disembelih seekor untuk diambil hatinya selama empat puluh hari, seh
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

@@ -62,7 +62,7 @@ Pandangan mataku selalu di Lauhil Mahfud dan aku tenggelam dalam lautan Ilmu ا�
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-40 : Abdul Qodir Diberi Buku Untuk Mencatat Murid-Muridnya Sampai Hari Kiamat
 
@@ -76,7 +76,7 @@ Lebih lanjut beliau bersabda: “Tanganku tidak akan lepas dari kepala murid mur
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

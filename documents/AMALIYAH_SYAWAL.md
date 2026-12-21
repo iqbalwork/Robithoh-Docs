@@ -62,7 +62,7 @@ Namun pakaian yang serba mewah itu bila ada orang yang memerlukannya, saat itu j
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-33: Syaikh Abdul Qodir Menyelamatkan Muridnya, Seorang Wanita Dari Pengkhianatan Lelaki Jahat
 
@@ -76,7 +76,7 @@ Waktu itu Syaikh sedang mengambil air wudhu untuk melaksanakan sholat di madrosa
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

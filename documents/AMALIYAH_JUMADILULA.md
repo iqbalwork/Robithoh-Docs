@@ -64,7 +64,7 @@ Kemudian ia pulang kegurunya sambil memperlihatkan mahkota merah dan sorban hija
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah ke-36 : Syaikh Ahmad Kanji Menjunjung Kayu Bakar Di Atas Kepalanya
 
@@ -78,7 +78,7 @@ Setibanya ditempat Syaikh Abi Ishak Maghribi, gurunya itu berkata : “Nah Syaik
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

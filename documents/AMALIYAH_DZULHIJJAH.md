@@ -78,7 +78,7 @@ Anak buah perampok itu seluruhnya mengikuti jejak langkah pemimpinnya dan kembal
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 

@@ -62,7 +62,7 @@ Sejak itu beliau terus-menerus meraih pangkat yang sempurna berkat rahmat اَل
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 Manqobah Ke-4 : Budi Pekerti Syaikh Abdul Qodir
 
@@ -74,7 +74,7 @@ Beliau diwarisi akhlak Nabi Muhammad Shollallohu 'Alaihi Wasallam, tampan Nabi Y
 
 Alloohumman tsur A’laihin nafahaati war Ridhwaan, Wa’amiddanaa Bi Asroorihii Fii Kulli Waqtiw Wamakaan.
 
-———۞۞۞———
+---
 
 DOA MANQOBAH
 
