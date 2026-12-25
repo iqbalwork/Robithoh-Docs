@@ -141,3 +141,58 @@
 **Alif Laam Miiim Zaalikal Kitaabu laa roiba fiihi hudal lil muttaqiin Alladziina yuminuuna bil ghoibi wa yuqiimuunas sholaata wa mimmaa rozaqnaahum yunfiquunl Wallaziina yuminuuna bimaa unzila ilaika wa maa unzila min qoblika wa bil aakhiroti hum yuuqinuun Ulaaika alaa hudam mir Robbihim wa ulaaika humul muflihuunn.**
 
 *Dengan menyebut Nama اَللّهُ yang Maha Pengasih lagi Maha Penyayang. Alif, laam miim. Kitab (Al Qur’an) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa. (yaitu) mereka yang beriman kepada yang ghaib, yang mendirikan sholat, dan menafkahkan sebagian rezeki yang Kami anugerahkan kepada mereka. Dan mereka beriman kepada Kitab (Al Qur’an) yang telah diturunkan kepadamu dan kitab-kitab yang telah diturunkan sebelummu, serta mereka yakin akan adanya (kehidupan) akhirat. Mereka itulah yang tetap mendapat petunjuk dari Tuhannya. Dan merekalah orang-orang yang beruntung.*
+
+---
+
+وَاِلٰهُكُمْ اِلٰهٌ وَّاحِدٌۚ لَآ اِلٰهَ اِلَّا هُوَ الرَّحْمٰنُ الرَّحِيْمُ
+اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۚ اَلْحَيُّ الْقَيُّوْمُ ەۚ لَا تَأْخُذُهٗ سِنَةٌ وَّلَا نَوْمٌۗ لَهٗ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ مَنْ ذَا الَّذِيْ يَشْفَعُ عِنْدَهٗٓ اِلَّا بِاِذْنِهٖۗ يَعْلَمُ مَا بَيْنَ اَيْدِيْهِمْ وَمَا خَلْفَهُمْۚ وَلَا يُحِيْطُوْنَ بِشَيْءٍ مِّنْ عِلْمِهٖٓ اِلَّا بِمَا شَاۤءَۚ وَسِعَ كُرْسِيُّهُ السَّمٰوٰتِ وَالْاَرْضَۚ وَلَا يَـُٔوْدُهٗ حِفْظُهُمَاۚ وَهُوَ الْعَلِيُّ الْعَظِيْمُ
+
+**Wa ilaahukum ilaahuw waahid, laa ilaaha illaa Huwar Rohmaanur Rohiim. Alloohu laa ilaaha illaa Huwal Hayyul Qoyyuum, laa ta’khudzuhuu sinatuw wa laa naum, lahuu maa fis samaawaati wa maa fil ardh, man dzalladzii yasyfa’u ‘indahuu illaa bi-idznih, ya’lamu maa baina aidiihim wa maa kholfahum, wa laa yuhiithuuna bisyai-in min ‘ilmihii illaa bimaa syaa’, wasi’a Kursiyyuhus samaawaati wal ardh, wa laa ya’uuduhuu hifzhuhumaa wa Huwal ‘Aliyyul ‘Azhiim.**
+
+*Dan Tuhan-Mu Tuhan yang satu. Tiada Tuhan selain Dia, yang Maha Pengasih lagi Maha Penyayang. اَللّهُ tidak ada tuhan melainkan Dia yang hidup kekal lagi terus menerus mengurus (makhluk-Nya); tidak mengantuk dan tidak tidur. Kepunyaan-Nya apa yang di langit dan apa yang di bumi. Siapakah yang dapat memberi syafa’at di sisi اَللّهُ tanpa izin-Nya? اَللّهُ mengetahui apa-apa yang di hadapan mereka dan di belakang mereka, dan mereka tidak mengetahui apa-apa dari ‘ilmu اَللّهُ melainkan apa yang dikehendaki-Nya. Kursi اَللّهُ meliputi langit dan bumi. Dan اَللّهُ tidak merasa berat memelihara keduanya, dan اَللّهُ Maha Tinggi lagi Maha Besar.*
+
+---
+
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ (١) وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِ (٢) لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍ (٣) تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍ (٤) سَلٰمٌ هِيَ حَتّٰى مَطْلَعِ الْفَجْرِ (٥)
+
+**Bismillaahirrohmaanirrohiim.**  
+**Innaa anzalnaahu fii lailatil-qodr, wa maa adrooka maa lailatul-qodr, lailatul-qodri khoirum min alfi syahr, tanazzalul-malaa-ikatu war-ruuhu fiihaa bi-idzni robbihim min kulli amr, salaamun hiya hattaa mathla’il-fajr.**
+
+*Dengan nama اَللّهُ Yang Maha Pengasih, Maha Penyayang. Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada malam kemuliaan; dan tahukah kamu apakah malam kemuliaan itu? Malam kemuliaan itu lebih baik dari seribu bulan; pada malam itu turun malaikat-malaikat dan malaikat Jibril dengan izin Tuhannya untuk mengatur segala urusan; malam itu (penuh) kesejahteraan sampai terbit fajar.*
+
+---
+
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+وَالْعَصْرِ (١) اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍ (٢) اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ (٣)
+
+**Bismillaahirrohmaanirrohiim.**  
+**Wal-‘ashr. Innal-insaana lafii khusr. Illal-ladziina aamanuu wa ‘amilush-shoolihaati wa tawaashou bil-haqqi wa tawaashou bish-shobr.**
+
+*Artinya: Demi masa, sungguh, manusia berada dalam kerugian, kecuali orang-orang yang beriman dan mengerjakan kebajikan serta saling menasihati untuk kebenaran dan saling menasihati untuk kesabaran.*
+
+---
+
+بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُ (١) وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًا (٢) فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا (٣)
+
+**Bismillaahirrohmaanirrohiim.**  
+**Idzaa jaa-a nashrulloohi wal-fath. Wa ro-aitan-naasa yadkhuluuna fii diinillaahi afwaajaa. Fa sabbih bihamdi robbika wastaghfirh, innahuu kaana tawwaabaa.**
+
+*Artinya: Apabila telah datang pertolongan اَللّهُ dan kemenangan, dan kamu lihat manusia masuk agama اَللّهُ dengan berbondong-bondong, maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia adalah Maha Penerima tobat.*
+
+---
+
+اِنَّ اللّٰهَ وَمَلٰۤىِٕكَتَهٗ يُصَلُّوْنَ عَلَى النَّبِيِّۗ يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا صَلُّوْا عَلَيْهِ وَسَلِّمُوْا تَسْلِيْمًا
+
+**Innallooha wa malaa-ikatahuu yusholluuna ‘alan-nabiy, yaa ayyuhal-ladziina aamanuu sholluu ‘alaihi wa sallimuu tasliimaa.**
+
+*Artinya: Sesungguhnya اَللّهُ dan para malaikat-Nya bersholawat untuk Nabi. Wahai orang-orang yang beriman! Bersholawatlah kamu untuk Nabi dan ucapkanlah salam dengan penuh penghormatan kepadanya.*
+
+---
+
+اَللّٰهُمَّ صَلِّ صَلَاةً كَامِلَةً وَسَلِّمْ سَلَامًا تَامًّا عَلَى سَيِّدِنَا مُحَمَّدِ نِالَّذِي تَنْحَلُّ بِهِ الْعُقَدُ، وَتَنْفَرِجُ بِهِ الْكُرَبُ، وَتُقْضَى بِهِ الْحَوَائِجُ، وَتُنَالُ بِهِ الرَّغَائِبُ وَحُسْنُ الْخَوَاتِمِ وَيُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ الْكَرِيمِ وَعَلَى آلِهِ وَصَحْبِهِ فِي كُلِّ لَمْحَةٍ وَنَفَسٍ بِعَدَدِ كُلِّ مَعْلُومٍ لَكَ (3x) الْفَاتِحَةَ
+
+**Alloohumma sholli sholaatan kaamilatan wa sallim salaaman taamman ‘alaa sayyidinaa Muhammadinil-ladzii tanhallu bihil-‘uqod, wa tanfariju bihil-kurob, wa tuqdhoo bihil-hawaa-ij, wa tunaalu bihir-roghoo-ib, wa husnul-khowaatim, wa yustasqol-ghomaamu bi-wajhihil-kariim, wa ‘alaa aalihii wa shohbihii fii kulli lamhatin wa nafasin bi-‘adadi kulli ma’luumin lak (3x). Al-Faatihah.**
+
+*Ya اَللّهُ, limpahkanlah sholawat yang sempurna dan curahkanlah salam yang seutuhnya kepada junjungan kami Nabi Muhammad Shollallohu ‘Alaihi Wasallam, yang dengan berkahnya segala ikatan (kesulitan) dapat terurai, segala kesusahan dapat dilenyapkan, segala hajat dapat terpenuhi, segala keinginan dan akhir hidup yang baik (husnul khotimah) dapat dicapai, dan berkat wajahnya yang mulia hujan pun diturunkan dari awan. Dan (semoga sholawat dan salam ini) tercurah pula kepada keluarga dan para sahabatnya, pada setiap kedipan mata dan embusan napas, sebanyak jumlah segala hal yang Engkau ketahui.*

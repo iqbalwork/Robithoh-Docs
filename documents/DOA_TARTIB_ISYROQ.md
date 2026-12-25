@@ -12,6 +12,14 @@
 
 ---
 
+### Pembuka Tartib Do'a Isyroq (7x)
+
+قَلْبِي قُطْبِي؛ وَقَالَبِيْ لُبْنَانِي؛ سِرِّي خَضِرِي، وَعَيْنُ عِرْفَانِي؛ هَارُونَ عَقْلِي؛ وَكَلِيمِي رُوْحِي فِرْعَوْنِي نَفْسِي وَالْهَوَى هَامَانِي (7x)
+
+*Qolbii quthbii wa qoolabii lubnaanii; sirrii khodhirii, wa ‘ainu ‘irfaanii; haaruuna ‘aqlii; wa kaliimii ruuhii fir’aunii nafsii wal hawaa haamaanii (7x)*
+
+---
+
 ### 1. Do'a Nur & Perlindungan Angin Merah (Riihil Ahmar)
 
 بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ

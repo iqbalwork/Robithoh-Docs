@@ -78,11 +78,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-Artinya: “Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 Sholat Taubat :
 
