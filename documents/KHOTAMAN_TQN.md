@@ -94,6 +94,8 @@
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
 
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
+
 ---
 
 اَللّٰهُمَّ يَا قَاضِيَ الْحَاجَاتِ (100x)
@@ -152,7 +154,7 @@
 
 ---
 
-إِلَى حَضْرَةِ الْإِمَامِ خَوَاجِكَانِ الْفَاتِحَةُ (100x)
+إِلَى حَضْرَةِ الْإِمَامِ خَوَاجِكَانِ الْفَاتِحَةُ
 
 **Ilaa hadlrotil Imaam Khowaajikan, Al-Faatihah**
 
@@ -163,6 +165,8 @@
 اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدِ نِالنَّبِيِّ الْأُمِّيِّ وَعَلَى الِهِ وَصَحْبِهِ وَسَلِّمْ (100x)
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
+
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
 
 ---
 
@@ -178,11 +182,15 @@
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
 
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
+
 ---
 
 إِلَى حَضْرَةِ الْإِمَامِ الرَّبَّانِيِّ الْفَاتِحَةُ
 
 **Ilaa hadlrotil Imaamir Robbaani,. Al-Faatihah**
+
+*Semoga disampaikan ke hadapan Imam Robbani. Al-Fatihah*
 
 ---
 
@@ -224,6 +232,8 @@
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
 
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
+
 ---
 
 حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَكِيْلُ (500x)
@@ -237,6 +247,8 @@
 اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدِ نِالنَّبِيِّ الْأُمِّيِّ وَعَلَى الِهِ وَصَحْبِهِ وَسَلِّمْ (100x)
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
+
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
 
 ---
 
@@ -252,6 +264,8 @@
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
 
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
+
 ---
 
 نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيْرُ (500x)
@@ -265,6 +279,8 @@
 اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدِ نِالنَّبِيِّ الْأُمِّيِّ وَعَلَى الِهِ وَصَحْبِهِ وَسَلِّمْ (100x)
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
+
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
 
 ---
 
@@ -280,6 +296,8 @@
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
 
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
+
 ---
 
 يَا خَفِيَّ اللُّطْفِ أَدْرِكْنِي بِلُطْفِكَ الْخَفِيِّ (500x)
@@ -293,6 +311,8 @@
 اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدِ نِالنَّبِيِّ الْأُمِّيِّ وَعَلَى الِهِ وَصَحْبِهِ وَسَلِّمْ (100x)
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
+
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
 
 ---
 
@@ -308,6 +328,8 @@
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
 
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
+
 ---
 
 لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِيْنَ (500x)
@@ -321,6 +343,8 @@
 اَللّٰهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدِ نِالنَّبِيِّ الْأُمِّيِّ وَعَلَى الِهِ وَصَحْبِهِ وَسَلِّمْ (100x)
 
 **Alloohumma sholli ‘alaa Sayyidinaa Muhammadinin Nabiyyil Ummiyyi, wa ’alaa aalihii wa shohbihii wa sallim. (100x)**
+
+*Yaa اَللّهُ, semoga Engkau menambah rahmat kepada junjungan kami sekalian Nabi Muhammad yang ummi dan kepada keluarganya semoga melimpah keselamatan.*
 
 ---
 
@@ -347,6 +371,10 @@ Kemudian TAWAJJUH Dilanjutkan dengan membaca :
 ---
 
 يَا لَطِيْفُ (16.641x)
+
+**Yaa lathiif (16.641x)**
+
+---
 
 يَا لَطِيْفُ (3x)
 

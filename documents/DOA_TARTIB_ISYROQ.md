@@ -1,7 +1,4 @@
 # DO'A TARTIB ISYROQ (DO'A SAEFI)
-## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 ---
 
@@ -9,6 +6,14 @@
 
 - **Waktu Mengamalkan**: Dibaca 1 kali setelah Sholat Tahajjud dan 1 kali setelah Sholat Isyroq.
 - **Syarat Khusus Riyadhoh Saefi**: Tidak bersentuhan dengan perempuan (walaupun ibu, anak, mertua, dll.) selama 40 hari 40 malam *(Syaikh Muhammad Abdul Gaos Saefulloh Maslul, Sabtu 4 April 2026)*.
+
+---
+
+### Pembuka Tartib Do'a Isyroq (7x)
+
+قَلْبِي قُطْبِي؛ وَقَالَبِيْ لُبْنَانِي؛ سِرِّي خَضِرِي، وَعَيْنُ عِرْفَانِي؛ هَارُونَ عَقْلِي؛ وَكَلِيمِي رُوْحِي فِرْعَوْنِي نَفْسِي وَالْهَوَى هَامَانِي (7x)
+
+*Qolbii quthbii wa qoolabii lubnaanii; sirrii khodhirii, wa ‘ainu ‘irfaanii; haaruuna ‘aqlii; wa kaliimii ruuhii fir’aunii nafsii wal hawaa haamaanii (7x)*
 
 ---
 

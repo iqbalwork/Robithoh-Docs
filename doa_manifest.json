@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-21T03:48:04Z",
+  "version": 7,
+  "updatedAt": "2026-12-25T03:07:26Z",
   "totalDocuments": 32,
   "documents": [
     {
@@ -244,8 +244,8 @@
     },
     {
       "fileName": "DOA_SETELAH_BADA_JUMAT.md",
-      "sha256": "527a3842ea79eb7de971ebb7af659143be2a22d3c0464f88b3419d330dd6537f",
-      "size": 1479,
+      "sha256": "46fdf4d1e565d2f8cfd6f903f964b29c781d25749283bec2684824fade9a268b",
+      "size": 1330,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_SETELAH_BADA_JUMAT.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_SETELAH_BADA_JUMAT.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DOA_SETELAH_BADA_JUMAT.md",
@@ -300,8 +300,8 @@
     },
     {
       "fileName": "DOA_TARTIB_ISYROQ.md",
-      "sha256": "8f1d030e558e8184a68e5e3010e2fd45d651cce0118a462694bb23526cf6ca44",
-      "size": 8764,
+      "sha256": "8bdb5140245f2083bc21a14e5f87266ed71e39e18bf41ad461d48211647df630",
+      "size": 9124,
       "url": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_TARTIB_ISYROQ.md",
       "rawUrl": "https://raw.githubusercontent.com/iqbalwork/Robithoh-Docs/main/documents/DOA_TARTIB_ISYROQ.md",
       "pagesUrl": "https://iqbalwork.github.io/Robithoh-Docs/documents/DOA_TARTIB_ISYROQ.md",

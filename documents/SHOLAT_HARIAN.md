@@ -270,6 +270,12 @@ Subhaanallohi wal hamdu lillaahi wa  laa ilaaha illalloohi walloohu Akbar
 
 *Artinya : Maha Suci اَللّهُ, Segala Puji bagi اَللّهُ, Tidak ada tuhan kecuali اَللّهُ, اَللّهُ Maha Besar.*
 
+**Do’a setelah sholat Tasbih :**
+
+اَللّٰهُمَّ تَقَبَّلْ مِنَّا وُضُوْءَنَا، وَصَلَاتَنَا، وَصِيَامَنَا، وَقِيَامَنَا، وَرُكُوْعَنَا، وَسُجُوْدَنَا، وَقُعُوْدَنَا وَخُشُوْعَنَا وَتَسْبِيْحَنَا وَتَضَرُّعَنَا وَلَا تَضْرِبْ وُجُوْهَنَا، يَا إِلٰهَ الْعَالَمِيْنَ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِيْنَ
+
+Alloohumma taqobbal minnaa wudluu-anaa, wa sholaatanaa, wa shiyaamanaa, wa qiyaamanaa, wa rukuu’anaa, wa sujuudanaa, wa qu’uudanaa, wa khusyuu’anaa, wa tasbiihanaa wa laa tadhrib wujuuhanaa, yaa ilaahal ‘aalamiina, wa yaa khoiron-naashiriina, birohmatika yaa arhamar-roohimiin
+
 ---
 
 8. Sholat Witir (Dikerjakan dengan duduk)
@@ -285,6 +291,8 @@ Ushollii sunnatal witri tsalaasa roka’aatin lillaahi ta’aala
 Artinya : Saya niat sholat sunnah Witir tiga roka’at karena اَللّهُ Ta’ala.*                                :
 
  - Roka’at pertama setelah Al-Fatihah membaca surat : Al-A’laa
+
+*Catatan : saat membaca surat Al-A’laa pada roka’at pertama, ayat pertamanya dibaca 3 kali.*
 
 سَبِّحِ ٱسۡمَ رَبِّكَ ٱلۡأَعۡلَى ١ ٱلَّذِي خَلَقَ فَسَوَّىٰ ٢ وَٱلَّذِي قَدَّرَ فَهَدَىٰ ٣ وَٱلَّذِيٓ أَخۡرَجَ ٱلۡمَرۡعَىٰ ٤ فَجَعَلَهُۥ غُثَآءً أَحۡوَىٰ ٥ سَنُقۡرِئُكَ فَلَا تَنسَىٰٓ ٦ إِلَّا مَا شَآءَ ٱللَّهُۚ إِنَّهُۥ يَعۡلَمُ ٱلۡجَهۡرَ وَمَا يَخۡفَىٰ ٧ وَنُيَسِّرُكَ لِلۡيُسۡرَىٰ ٨ فَذَكِّرۡ إِن نَّفَعَتِ ٱلذِّكۡرَىٰ ٩ سَيَذَّكَّرُ مَن يَخۡشَىٰ ١٠ وَيَتَجَنَّبُهَا ٱلۡأَشۡقَى ١١ ٱلَّذِي يَصۡلَى ٱلنَّارَ ٱلۡكُبۡرَىٰ ١٢ ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحۡيَىٰ ١٣ قَدۡ أَفۡلَحَ مَن تَزَكَّىٰ ١٤ وَذَكَرَ ٱسۡمَ رَبِّهِۦ فَصَلَّىٰ ١٥ بَلۡ تُؤۡثِرُونَ ٱلۡحَيَوٰةَ ٱلدُّنۡيَا ١٦ وَٱلۡأٓخِرَةُ خَيۡرٞ وَأَبۡقَىٰٓ ١٧ إِنَّ هَٰذَا لَفِي ٱلصُّحُفِ ٱلۡأُولَىٰ ١٨ صُحُفِ إِبۡرَٰهِيمَ وَمُوسَىٰ ١
 
@@ -458,11 +466,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 ---
 
@@ -916,11 +924,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya: “Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 ---
 
@@ -1115,11 +1123,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 ---
 
@@ -1132,6 +1140,8 @@ Niat Sholat :
 Ushollii sunnatad dzuhri rok’ataini qobliyatan lillaahi ta’aala
 
 *Artinya:Saya niat sholat sunnah qobliyah dhuhur dua roka’at karena اَللّهُ ta’ala*
+
+ - Setelah Al-Fatihah membaca : Al-Ikhlash
 
 ---
 
@@ -1172,7 +1182,7 @@ Usholli sunnatad dzuhri rok’ataini ba’diyatan lillahi ta’aala
 
 *Artinya :Saya niat sholat sunnah ba’da Dzuhur dua roka’at karena اَللّهُ Ta’ala*
 
- - Setelah Al-Fatihah membaca : Surat Pendek
+ - Setelah Al-Fatihah membaca : Al-Ikhlash
 
 ## WAKTU ASHAR
 
@@ -1251,15 +1261,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
-
-**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
-**Artinya:**
-Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 4. **Sholat Sunnah Qobliyah Ashar :**
 
@@ -1273,7 +1279,7 @@ Ushollii sunnatal ashri rok’ataini lillaahi ta’aala
 
 *Artinya :Saya niat sholat sunnah Ashar dua roka’at karena اَللّهُ Ta’ala*
 
- - Setelah Al-Fatihah membaca : Surat Pendek
+ - Setelah Al-Fatihah membaca : Al-Ikhlash
 
 ---
 
@@ -1385,15 +1391,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
-
-**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
-**Artinya:**
-Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 ---
 
@@ -1407,7 +1409,7 @@ Ushollii Sunnata Qobla magribi Rok’ataini Lillahi Ta’ala
 
 *Artinya : Saya niat sholat sunnah qobla magrib Lillahi Ta’ala dua roka’at karena اَللّهُ Ta’ala*
 
- - Setelah Al-Fatihah membaca : Surat Pendek
+ - Setelah Al-Fatihah membaca : Al-Ikhlash
 
 ---
 
@@ -1448,7 +1450,7 @@ Usholli Sunnatal maghribi rok’ataini ba’diyatan lillahi ta’aala
 
 *Artinya : Saya niat sholat sunnah ba’da magrib dua roka’at karena اَللّهُ Ta’ala*
 
- - Setelah Al-Fatihah membaca : Surat Pendek
+ - Setelah Al-Fatihah membaca : Al-Ikhlash
 
 ---
 
@@ -1464,7 +1466,8 @@ Ushollii sunnatal awwaabiin rok’ataini lillaahi ta’alaa
 
 *Artinya : Saya niat sholat sunnah Awwaabiin dua roka’at karena اَللّهُ Ta’ala*
 
- - Setelah Al-Fatihah membaca : Surat Pendek
+ - Roka’at pertama setelah Al-Fatihah membaca surat : Al-Kafirun
+ - Roka’at kedua setelah Al-Fatihah membaca surat : Al-Ikhlash
 
 ---
 
@@ -1565,19 +1568,17 @@ Ushollii sunnatan lihifzhil iimaan rok’ataini lillaahi ta’alaa
 
 *Artinya : Saya niat sholat sunnah Li Hifdhil Imaan dua roka’at karena اَللّهُ Ta’ala*
 
- - Roka’at pertama setelah Al-Fatihah membaca surat : Al-Kafirun
+ - Roka’at pertama setelah Al-Fatihah membaca surat : Ali ‘Imron (Ayat 193)
 
-بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
-قُلۡ يَٰٓأَيُّهَا ٱلۡكَٰفِرُونَ ١ لَآ أَعۡبُدُ مَا تَعۡبُدُونَ ٢ وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ ٣ وَلَآ أَنَا۠ عَابِدٞ مَّا عَبَدتُّمۡ ٤ وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ ٥ لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ ٦
+رَبَّنَآ اِنَّنَا سَمِعْنَا مُنَادِيًا يُّنَادِيْ لِلْاِيْمَانِ اَنْ اٰمِنُوْا بِرَبِّكُمْ فَاٰمَنَّا
 
-Bismillaahirrohmaanirrohiim*Qul Yaa Ayyuhal Kaafiruun, Laa A’budu Maa Ta’buduun, Walaa Anntum ‘AaBiduuna Maa A’bud, Walaa Ana ‘Aabidum maa ‘Abattum, Walaa Anntum ‘Aa-Biduuna Maa A’bud, Lakum Diinukum Waliya-Diin
+Robbanaa innanaa sami’naa munaadiyay yunaadii lil-iimaani an aaminuu birobbikum fa aamannaa
 
- - Roka’at kedua setelah Al-Fatihah membaca surat : Al-Ikhlas
+ - Roka’at kedua setelah Al-Fatihah membaca surat : Ali ‘Imron (Ayat 193)
 
-بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ
-قُلۡ هُوَ ٱللَّهُ أَحَدٌ ١ ٱللَّهُ ٱلصَّمَدُ ٢ لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ ٣ وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ ٤
+رَبَّنَا فَاغْفِرْ لَنَا ذُنُوْبَنَا وَكَفِّرْ عَنَّا سَيِّاٰتِنَا وَتَوَفَّنَا مَعَ الْاَبْرَارِ
 
-Bismillaahirrohmaanirrohiim*Qul Huwalloohu Ahad, Alloohus-Shomad, Lam Yalid Wa Lam Yuulad, Wa Lam Yakul-Lahuu Kufuwan Ahad.
+Robbanaa faghfir lanaa dzunuubanaa wa kaffir ‘annaa sayyi-aatinaa wa tawaffanaa ma’al-abroor
 
 ---
 
@@ -1609,15 +1610,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
-
-**Alhamdulillahilladziii faddholanaa ‘alaaa katsiirimm min ibaadihil mu’miniiin** *(baca 38 kali di dalam hati)*
-**Artinya:**
-Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 ---
 
@@ -1648,7 +1645,7 @@ Ushollii sunnatal isya’i rok’ataini qobliyatan lillaahi ta’aala
 
 *Artinya :Saya niat sholat sunnah qobliyah isya dua roka’at karena اَللّهُ Ta’ala*
 
- - Setelah Al-Fatihah membaca : Surat Pendek.
+ - Setelah Al-Fatihah membaca : Al-Ikhlash
 
 ---
 
@@ -1861,11 +1858,11 @@ wa-in ta’udduu ni’mata allaahi laa tuhsuuhaa inna al-insaana lazhaluumun kaf
 
 Setelah Salam langsung sujud sambil berdo’a : :
 
-اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ سَجَدَ وَجْهِى لِلَّذِى خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ
+الْحَمْدُ لِلّٰهِ الَّذِيْ فَضَّلَنَا عَلٰى كَثِيْرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِيْنَ
 
-Allohumma laka sajadtu wa bika aamantu, wa laka aslamtu, sajada wajhiya lilladhi khalqahu, wa sawwarahu, wa shaqqa sam’ahu wa basarahu, tabaarak-Allohu ahsanul khaaliqeen.
+**Alhamdulillaahilladzii faddholanaa ‘alaa katsiirim min ‘ibaadihil mu’miniin** *(baca 38 kali di dalam hati)*
 
-*Artinya:“Ya, اَللّهُ untuk-mu aku bersujud, kepada-Mu aku beriman dan aku serahkan diriku kepada-Mu, telah bersujud wajahku kepada yang telah menciptakannya, membentuk rupanya, memberikan pendengaran dan penglihatanya, maha mulia اَللّهُ pencipta yang paling baik”.*
+*Artinya : Segala puji bagi اَللّهُ yang melebihkan kami dari banyak hamba-hamba-Nya yang beriman. (QS. An-Naml 27: Ayat 15)*
 
 ---
 
