@@ -1,35 +1,32 @@
 # DO’A SETELAH MENGUCAPKAN SALAM KEKANAN DAN KEKIRI KETIKA SHOLAT
-## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 ---
 
 ### 1. Salam Ke Kanan
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ
 
-*Ditambah dengan:*
+*Ditambah dengan membaca:*
 
-إِنِّي أَسْأَلُكَ فَوْزًا بِالْجَنَّةِ
+إِنِّيْ أَسْأَلُكَ فَوْزًا بِالْجَنَّةِ
 
 **Inni As Aluka Fauza Bil jannah**
 
-> *Artinya: Sesungguhnya aku memohon kepada-Mu kemenangan (keberuntungan) dengan Surga.*
+> *Artinya: "Sesungguhnya aku memohon kepada-Mu kemenangan (keberuntungan) dengan Surga."*
 
 ---
 
 ### 2. Salam Ke Kiri
 
-السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ
 
-*Ditambah Dengan:*
+*Ditambah dengan membaca:*
 
-إِنِّي اَسْأَلُكَ نَجَاةً مَّنَ النَّارِ وَالْعَفْوَ عِنْدَ الْحِسَابِ
+إِنِّيْ أَسْأَلُكَ نَجَاةً مِّنَ النَّارِ وَالْعَفْوَ عِنْدَ الْحِسَابِ
 
 **Inni As Aluka Najatam Minannar Wa Afwa ‘Indal Hisab**
 
-> *Artinya: "Sesungguhnya Saya Meminta Kepada Engkau Keselamatan Dari Api Neraka, Dan Pengampunan Di Hari Perhitungan amal."*
+> *Artinya: "Sesungguhnya saya meminta kepada Engkau keselamatan dari api neraka, dan pengampunan di hari perhitungan amal."*
 
 ---
 

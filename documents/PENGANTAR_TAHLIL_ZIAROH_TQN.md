@@ -1,4 +1,4 @@
-# PENGANTAR TAHLIL & ZIAROH QUBUR THORIQOH QODIRRIYAH NAQSYABANDIYYAH MA’HAD SURYALAYA SIRNARASA PPKN III
+# PENGANTAR TAHLIL & ZIAROH QUBUR THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA’HAD SURYALAYA SIRNARASA PPKN III
 
 Pelaksanaan ziaroh qubur merupakan ‘amaliah yang tidak terpisahkan dari kehidupan para ikhwan yang dicontohkan oleh Pangersa Abah Anom. Untuk itulah agar ziaroh qubur memperoleh makna hakiki, tentunya ‘amaliahnya pun mesti sesuai dengan contoh dari Pangersa Abah Anom.
 

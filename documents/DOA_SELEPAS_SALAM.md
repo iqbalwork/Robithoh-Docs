@@ -1,9 +1,4 @@
 # DO'A SETIAP SETELAH SALAM SHOLAT (QS. FATHIR: 34)
-## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
-
-*Al Khoir 38 ~ Pangersa ABAH AOS Qs*
 
 ---
 

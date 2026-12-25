@@ -1,8 +1,4 @@
 # DO'A HENDAK TIDUR
-## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
-
 ---
 
 ### Teks Do'a Hendak Tidur
@@ -22,5 +18,3 @@
 *Dengan menyebut nama-Mu ya اَللّهُ, aku hidup dengan kehidupan abadi akhirat.*
 
 ---
-
-**Amaliyah Sebelum Tidur:** Lihat Panduan Lengkap Rangkaian Salat & Zikir Sebelum Tidur

@@ -1,51 +1,58 @@
 # MC Manaqib
 
+## MC TERBARU PENGAJIAN KETAHANAN NASIONAL NKRI
+**AMANAH PENGERSA ABAH SELASA 22 SEPTEMBER 2026, MARKAS BESAR PENGHULU PESANTREN KETAHANAN NASIONAL III**
+
 ---
 
-Assalamualaikum warohmatulloh wabarokatuh. Bismillahirrohmanirrohim Alhamdulillahi robbil alamin Washsholatu wassalaamu ala syamsil mursalin wa qomarin nabiyyin wa sidroti muntahal ‘arifin sayidina Muhammadin wa ala alihi washohbihi ajma’in (ammaa ba’ad).
+اَلسَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
 
-Pangajian anti gempa manaqib ieu dina raraga ngarayakeun 9 kamenangan :
+Bismillahirrohmanirrohim Alhamdulillahi robbil alamin Washsholatu Wassalaamu ala syamsil mursalin wa qomarin nabiyyin wa sidroti muntahal ‘arifin sayidina Muhammadin wa ala alihi washohbihi ajma’in amma ba’du
 
-1. La’alakum tattaquun
-2. Nuzulul Qur’an
-3. Lailatur Qodar
-4. Idul Fitri
-5. Minal ‘aa idiin wal faa iziin
+Pangajian Katahanan Nasional NKRI ti ayeuna dina raraga ngarayaken 12 kamenangan :
+
+1. La’alakum Tattaqun
+2. Nuzuulul Qur’an
+3. Lailatul Qodar
+4. I’dul fithri
+5. Minal A’idin Wal Faizin
 6. Maulid sareng Maulud Nabi Muhammad Shollallohu 'Alaihi Wasallam
-7. Kajayaan Agama sareng Nagara (Kabinet Merah Putih)
-8. Katahanan Nasional NKRI (Kabinet Merah Putih)
-9. Peradaban Dunia (Kabinet Merah Putih)
+7. Kejayaan Agama dan Negara (Kabinet Merah Putih)
+8. Ketahanan Nasional NKRI (Kabinet Merah Putih)
+9. Peradaban Dunia (Kabinet Merah putih)
+10. Kabinet Merah Putih Kabinet Seumur Hidup
+11. Presiden Seumur Hidup
+12. Wakil Presiden Seumur Hidup
 
-Kalayan Acara Runtuyan Salajengna :
+Ku acara dikawitan ku :
 
-### A. Kalayan acara Khidmat ‘Amaliyah
-1. Ngaoskeun ayat Al-Qur’an ku kersana : ……………………..
-2. Ngaoskeun sholawat thoriqiyyah ku kersana : ……………………..
-3. Ngaoskeun tanbih sareng teks pancasila ku kersana : ……………………..
-4. Ngaoskeun tawassul ku kersana : ……………………..
-5. Ngaoskeun Manqobah ku kersana : ……………………..
+**A. Khidmat ‘Amaliyah**
+1. Pamaosan ayat Al-Qur’an ku kersana: ……………………..
+2. Pamaosan Sholawat Thoriqiyyah ku kersana: ……………………..
+3. Pamaosan Ikrar santri PPKN sareng Pancasila ku kersana : ……………………..
+4. Pamaosan Tawassul ku kersana : ……………………..
+5. Pamaosan Manqobah Sajarah saurang pangbéla agama jeung nagara ku kersana : ……………………..
 
-### B. Tabaruk Kitab Fadhoilussyuhuur ku kersana : …………………….. (upami aya)
+**B. Tabaruk Kitab Fadhoilussyuhuur didugikeun ku kersana : ……………………..**
 
-### C. Khidmat ‘Ilmiyyah disanggakeun ku :
+**C. Khidmat ‘Ilmiyyah kangge kejayaan agama sareng negara didugikeun ku kersana: ……………………..**
 1. ……………………..
 2. ……………………..
 3. Pangersa Abah Aos
 
-### E. Ditutup ku aosan Bani Hasyim (3x) sareng Sholawat Badriyyah
+Pamaosan Sholawat Bani Hasyim 3 Wangsulan dilajeung ku Sholawat Badriyyah  
+Kapara petugas disanggaken 
 
-Kanggo para petugas disanggakeun sacara estafet.
-
-Wassalamu’alaikum warohmatulloh wabarokatuh.
+وَالسَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
 
 ---
 
-### Catetan Penting:
-*#UlahDirobahDitambahUlahDikurangan*  
-*#SapertosAnuParantosDimaklumatkeunKuPangersaAbah*
+### Catatan Penting:
+*#JanganDirobahDitambahJanganDikurang*  
+*#SepertiYangSudahDiMaklumatkanOlehPangersaAbah*
 
-Upami shohibul hajat hoyong disebat hajatna anu seueur…. Dugikeun wae ku MC sateuacan dibuka acara manaqib.
+Jika shohibul hajat ingin disebut hajatnya yang banyak…. Disampaikan saja oleh MC sebelum dibuka acara manaqib.
 
-Dawuhan Pangersa Abah : Nyebatkeun sacara lisan hiji-hiji hajat urang, hartosna ngadikte اَللّهُ, nganggep اَللّهُ teu uninga kana hajat urang. Parantos…. Cekap dina manah wae اَللّهُ parantos MAHA UNINGA. Sanaos teu disebat oge اَللّهُ Maha Uninga.
+Kata Pangersa Abah : Menyebut secara lisan satu persatu hajat kita, berarti mendikte اَللّهُ, menganggap اَللّهُ tidak tahu hajat kita. Sudah…. Cukup di hati saja اَللّهُ sudah MAHA TAHU. Bahkan tidak disebut pun اَللّهُ Maha Tahu.
 
-** Upami aya sambutan, sateuacan dibuka acara atanapi saparantos do’a manaqib sateuacan khidmah ‘ilmiyyah… Sareng maksimal 5 menit wae \
+** Jika ada sambutan, sebelum dibuka acara atau setelah do’a manaqib sebelum khidmah ‘ilmiyyah… Dan maksimal 5 menit saja \

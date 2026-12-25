@@ -1,15 +1,17 @@
 # MC Manaqib
 
 ## MC TERBARU PENGAJIAN KETAHANAN NASIONAL NKRI
-**AMANAH PENGERSA ABAH SELASA 22 SEPTEMBER 2026, MARKAS BESAR PENGHULU PESANTREN KETAHANAN NASIONAL III**
+
+**AMANAH PENGERSA ABAH RABU 11 NOVEMBER 2026, MARKAS BESAR PENGHULU PESANTREN KETAHANAN NASIONAL III**
 
 ---
 
 اَلسَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ
+Bismillaahirrohmaanirrohiim
 
-Bismillahirrohmanirrohim Alhamdulillahi robbil alamin Washsholatu Wassalaamu ala syamsil mursalin wa qomarin nabiyyin wa sidroti muntahal ‘arifin sayidina Muhammadin wa ala alihi washohbihi ajma’in amma ba’du
+Alhamdulillaahi robbil 'aalamin Washsholaatu wassalaamu 'ala syamsil mursaliin wa qomarin nabiyyiin wa sidroti muntahal 'aarifin sayyidinaa Muhammadin wa 'alaa aalihi washohbihi ajma'in. Ammaa ba'du..
 
-Pengajian Ketahanan Nasional NKRI kali ini dalam rangka merayakan 9 kemenangan :
+Pengajian Ketahanan Nasional NKRI mulai sekarang dalam rangka merayakan 12 kemenangan :
 
 1. La’alakum Tattaqun
 2. Nuzuulul Qur’an
@@ -20,18 +22,22 @@ Pengajian Ketahanan Nasional NKRI kali ini dalam rangka merayakan 9 kemenangan :
 7. Kejayaan Agama dan Negara (Kabinet Merah Putih)
 8. Ketahanan Nasional NKRI (Kabinet Merah Putih)
 9. Peradaban Dunia (Kabinet Merah putih)
+10. Kabinet Merah Putih Kabinet Seumur Hidup
+11. Presiden Seumur Hidup
+12. Wakil Presiden Seumur Hidup
 
 Dengan Acara Sebagai Berikut :
 
-**Khidmat ‘Amaliyah**
+**A. Khidmat ‘Amaliyah**
 1. Pembacaan ayat Al-Qur’an oleh : ……………………..
 2. Pembacaan Sholawat Thoriqiyyah oleh : ……………………..
-3. Pembacaan Tanbih dan Pancasila oleh : ……………………..
+3. Pembacaan Ikrar santri PPKN dan Pancasila oleh : ……………………..
 4. Pembacaan Tawassul oleh : ……………………..
-5. Pembacaan Manqobah sejarah pembela agama dan negara oleh : ……………………..
-6. Tabaruk Kitab Fadhoilussyuhuur disampaikan oleh : ……………………..
+5. Pembacaan Manqobah sejarah seorang pembela agama dan negara oleh : ……………………..
 
-8. **Khidmat ‘Ilmiyyah untuk kejayaan agama dan negara disampaikan oleh :**
+**B. Tabaruk Kitab Fadhoilussyuhuur disampaikan oleh : ……………………..**
+
+**C. Khidmat ‘Ilmiyyah untuk kejayaan agama dan negara disampaikan oleh : ……………………..**
 1. ……………………..
 2. ……………………..
 3. Pangersa Abah Aos

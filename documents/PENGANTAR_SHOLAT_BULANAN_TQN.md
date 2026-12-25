@@ -1,7 +1,7 @@
 # PENGANTAR SHOLAT SUNNAH BULANAN
 ## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
-Amaliyah Sholat Sunnah Bulanan di lingkungan Thoriqoh Qoodiriyyah Naqsyabandiyyah Ma'had Suryalaya Sirnarasa PPKN III diamalkan secara konsisten setiap bulannya mulai tanggal 20 Hijriah hingga akhir bulan Hijriah (klamp tanggal 29/30).
+Amaliyah Sholat Sunnah Bulanan di lingkungan Thoriqoh Qoodiriyyah Naqsyabandiyyah Ma'had Suryalaya Sirnarasa PPKN III diamalkan secara konsisten setiap bulannya mulai tanggal 20 Hijriah hingga akhir bulan Hijriah (tanggal 29 atau 30).
 
 ---
 

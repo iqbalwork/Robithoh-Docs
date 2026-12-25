@@ -1,7 +1,4 @@
 # ULUK SALAM KEPADA WALI MURSYID
-## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 ---
 
@@ -28,7 +25,7 @@
 *Assalaamu 'alaika*  
 *Yaa maalikaz zamaan,*  
 *Wa yaa imaamal makaan,*  
-*Wa yaa qoo-imu bi amrir rohmaan,*  
+*Wa yaa qoo-ima bi amrir rohmaan,*  
 *Wa yaa waaritsal kitaab,*  
 *Wa yaa naa-iba Rosuulillaahi Shollallohu 'Alaihi Wasallam,*  
 *Yaa man minas samaa-i wal ardhi 'aa-idatuhu,*  

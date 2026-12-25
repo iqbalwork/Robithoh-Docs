@@ -1,8 +1,4 @@
-# NADZOM SHOLAWAT BANI HASYIM
-## BACAAN SEBELUM MEMBACA SHOLAWAT BANI HASYIM
-### THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
+# Nadzom Sebelum Membaca Sholawat Bani Hasyim
 
 ---
 

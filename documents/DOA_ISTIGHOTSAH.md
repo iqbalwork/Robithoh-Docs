@@ -1,9 +1,6 @@
 # DOA ISTIGHOTSAH
-## THORIQOH QOODIRIYYAH NAQSYABANDIYYAH MA'HAD SURYALAYA SIRNARASA PPKN III
 
 *(Dibaca minimal 1 kali dalam sehari)*
-
-**Pengantar & Tatacara:** Lihat menu Pengantar Kumpulan Do'a - Do'a TQN
 
 ---
 

@@ -1,15 +1,15 @@
 # SILSILAH THORIQOT QOODIRIYYAH NAQSYABANDIYYAH MA’HAD SURYALAYA SIRNARASA PPKN III
 
-1. **Robbul Arbaabi Wamu'tiqur Riqoobi اَللّهُ Subhanahu Wa Ta'ala**
+1. **Robbul Arbaabi Wamu'tiqur Riqoobi اَللّهُ Subhanahu Wa Ta'aalaa**
 2. **Sayyidunaa Jibbriil 'Alaihis Salaam**
-3. **Sayyidunaa Manba-Ul 'Ilmi Wal Asroori Wa Makhzanul Faidli Wal Anwaari Wa Maljaa-Ul Ummati Wal Abroori Wamahbathu Jibriila Fil-Laili Wan Nahaari Wa Habiibulloohis Sattaaril Ladzii Unzila 'Alaihi Afdlolul Kutubi Wal Asfaari Sayyidunaa Muhammadunil Mukhtaari Shollaoohu 'Alaihi Wa 'Alaa Aalihi Wa Ash-Haabihil Akhyaar**
+3. **Sayyidunaa Manba-Ul 'Ilmi Wal Asroori Wa Makhzanul Faidli Wal Anwaari Wa Maljaa-Ul Ummati Wal Abroori Wamahbathu Jibriila Fil-Laili Wan Nahaari Wa Habiibulloohis Sattaaril Ladzii Unzila 'Alaihi Afdlolul Kutubi Wal Asfaari Sayyidunaa Muhammadunil Mukhtaari Shollalloohu 'Alaihi Wa 'Alaa Aalihi Wa Ash-Haabihil Akhyaar**
 4. **Sayyidunaa 'Aliy Karomalloohu Wajhah**
 5. **Sayyiduna Husain Rodliyalloohu 'Anhu**
 6. **Sayyidunaa Zainal 'Abidin Rodliyalloohu 'Anhu**
 7. **Sayyidunaa Muhammad Baaqir Rodliyalloohu 'Anhu**
 8. **Sayyidunaa Ja'far Shodhiq Rodliyalloohu 'Anhu**
 9. **Sayyidunaa Imam Musa Al-Kaadhim Rodliyalloohu 'Anhu**
-10. **Syekh Abul Hasan 'Ali Bin Musa Al-Ridho Rodliyalloohu 'Anhu**
+10. **Syekh Abul Hasan 'Ali Bin Musa Al-Ridlo Rodliyalloohu 'Anhu**
 11. **Syekh Ma'ruuf Al-Karkhi Rodliyalloohu 'Anhu**
 12. **Syekh Sirris Saqothi Rodliyalloohu 'Anhu**
 13. **Syekh Abul Qosim Junaidil Baghdadiy Rodliyallohu 'Anhu**
@@ -37,4 +37,4 @@
 35. **Syekh Tholhah Rodliyalloohu 'Anhu**
 36. **Syekh Abdulloh Mubarok Bin Nur Muhammad Rodliyalloohu 'Anhu**
 37. **Syekh Ahmad Shohibulwafa Tajul 'Arifin Rodliyalloohu 'Anhu**
-38. **Syekh Muhammad Abdul Gaos As Shomadany Saefulloh Maslul Al Qodiri An Naqsabandi Al Mutaqi Al Kamil Al Muwaffaq Al Mujadid Al Quthub Qoddasalloohu Sirroh**
+38. **Syekh Muhammad Abdul Gaos As Shomadany Saefulloh Maslul Al Qodiri An-Naqsyabandi Al Mutaqqi Al Kamil Al Muwaffaq Al Mujadid Al Quthub Qoddasalloohu Sirroh**

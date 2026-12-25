@@ -170,9 +170,22 @@ Perihara olehmu kehormatan guru-guru, dan berbuat baiklah kepada orang lain, ber
 
 Ketahuilah bahwa hakikat kemiskinan adalah perlu kepada orang lain, dan hakikat kekayaan tidak perlu kepada orang lain. Tasawwuf dicapai dengan jalan lapar dan pantangan dari hal-hal yang disukai dan dihalalkan, dan tidak banyak bicara, jika kamu berhadapan dengan orang faqir, jangan dimulai dengan ilmu, sebab akan menjauh denganmu. Sebaiknya, hendaklah dimulai dengan kasih sayang, bersikap lembutlah terhadapnya, membuatnya lebih dekat padamu.
 
-Tasawwuf dibangun diatas delapan hal yakni; 1. Dermawan, 2. Ridlo, 3. Sabar, 4. ‘Isyaroh, 5. Mengembara, 6. Berbusana bulu, 7. Pecinta alam, dan faqir. Dermawan Nabi Ibrohim, ridho Nabi Ishaq, sabar Nabi Ayyub, Isyarohnya Nabi Zakaria, mengembara seperti Nabi Yusuf, berbusana wool seperti Nabi Yahya, pecinta alam Nabi Isa, dan kefakiran Nabi Muhammad Shollallohu 'Alaihi Wasallam.
+Tasawwuf dibangun diatas delapan hal yakni;
+1. Dermawan,
+2. Ridlo,
+3. Sabar,
+4. ‘Isyaroh,
+5. Mengembara,
+6. Berbusana bulu,
+7. Pecinta alam, dan faqir.
 
-Bila kamu berkumpul bersama orang kaya, perlihatkan kegagahanmu, kerendahan hati bila berkumpul dengan orang miskin. Hendaknya kamu ikhlas dalam setiap perbuatan. Seharusnya selalu mengingat اَللّهُ. Jangan berprasangka buruk Kepada اَللّهُ. Harusnya berserah diri kepada اَللّهُ dalam segala perbuatan. Jangan menggantungkan diri kepada orang lain, walaupun keluarga walaupun teman sejawat. Layani faqir miskin dengan 3 hal; pertama, tawadhu’; kedua, budi pekerti; dan ketiga, kebeningan hati.
+Dermawan Nabi Ibrohim, ridho Nabi Ishaq, sabar Nabi Ayyub, Isyarohnya Nabi Zakaria, mengembara seperti Nabi Yusuf, berbusana wool seperti Nabi Yahya, pecinta alam Nabi Isa, dan kefakiran Nabi Muhammad Shollallohu 'Alaihi Wasallam.
+
+Bila kamu berkumpul bersama orang kaya, perlihatkan kegagahanmu, kerendahan hati bila berkumpul dengan orang miskin. Hendaknya kamu ikhlas dalam setiap perbuatan. Seharusnya selalu mengingat اَللّهُ. Jangan berprasangka buruk Kepada اَللّهُ. Harusnya berserah diri kepada اَللّهُ dalam segala perbuatan. Jangan menggantungkan diri kepada orang lain, walaupun keluarga walaupun teman sejawat. Layani faqir miskin dengan 3 hal;
+
+pertama, tawadhu’;
+kedua, budi pekerti;
+dan ketiga, kebeningan hati.
 
 Perhatikan olehmu bahwa yang paling dekat kepada اَللّهُ ialah orang yang paling budi pekertinya. Dan amal yang paling utama ialah memelihara hati dari melirik kepada selain اَللّهُ.
 
